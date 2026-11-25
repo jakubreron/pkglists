@@ -145,6 +145,7 @@ rofi-bluetooth-git
 rofi-emoji-git
 rsync
 rust
+seahorse
 sealwax
 slurp
 sof-firmware
