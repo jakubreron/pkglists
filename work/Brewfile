@@ -252,8 +252,6 @@ cask "microsoft-teams"
 cask "openlogi"
 # Android file transfer
 cask "openmtp"
-# Tool to reverse the direction of scrolling
-cask "scroll-reverser"
 # Team communication and collaboration software
 cask "slack"
 # Calling and messaging application focusing on security
