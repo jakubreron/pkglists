@@ -1,3 +1,6 @@
 @lhci/cli
+biome
 ccstatusline
+markdownlint
 npm
+stylelint
