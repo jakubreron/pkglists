@@ -231,6 +231,7 @@ cask "dbeaver-community"
 cask "figma"
 # Web browser
 cask "firefox"
+# JetBrains Mono patched with Nerd Fonts developer icons
 cask "font-jetbrains-mono-nerd-font"
 # Cross-platform Git credential storage for multiple hosting providers
 cask "git-credential-manager"
