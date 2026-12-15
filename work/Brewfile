@@ -136,7 +136,7 @@ brew "ncdu"
 # Fast, highly customisable system info script
 brew "neofetch"
 # Ambitious Vim-fork focused on extensibility and agility
-brew "neovim", args: ["HEAD"]
+brew "neovim"
 # Control nvim processes using `nvr` command-line tool
 brew "neovim-remote"
 # HTTP(S) server and reverse proxy, and IMAP/POP3 proxy server
@@ -197,6 +197,8 @@ brew "tree-sitter-cli"
 brew "watch"
 # Internet file retriever
 brew "wget"
+# Port of OpenAI's Whisper model in C/C++
+brew "whisper.cpp"
 # Check your $HOME for unwanted files and directories
 brew "xdg-ninja"
 # Friendly and fast tool for sending HTTP requests
