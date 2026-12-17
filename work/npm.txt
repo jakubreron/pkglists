@@ -4,3 +4,4 @@ ccstatusline
 markdownlint
 npm
 stylelint
+typescript
