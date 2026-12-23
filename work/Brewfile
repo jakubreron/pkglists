@@ -135,8 +135,6 @@ brew "mysql-client@8.4", link: true
 brew "ncdu"
 # Fast, highly customisable system info script
 brew "neofetch"
-# Ambitious Vim-fork focused on extensibility and agility
-brew "neovim"
 # Control nvim processes using `nvr` command-line tool
 brew "neovim-remote"
 # HTTP(S) server and reverse proxy, and IMAP/POP3 proxy server
@@ -207,6 +205,8 @@ brew "xdg-ninja"
 brew "xh"
 # Process YAML, JSON, XML, CSV and properties documents from the CLI
 brew "yq"
+# Programming language designed for robustness, optimality, and clarity
+brew "zig"
 # A window border system for macOS
 brew "felixkratz/formulae/borders"
 # GPU-accelerated terminal emulator
@@ -228,7 +228,7 @@ cask "chromium"
 # Anthropic's official Claude AI desktop app
 cask "claude"
 # Terminal-based AI coding assistant
-cask "claude-code"
+cask "claude-code@latest"
 # Universal database tool and SQL client
 cask "dbeaver-community"
 # Collaborative team software

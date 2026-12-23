@@ -1,5 +1,6 @@
 @lhci/cli
 biome
+markdownlint-cli
 markdownlint
 npm
 stylelint
