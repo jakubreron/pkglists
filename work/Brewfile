@@ -3,6 +3,8 @@ tap "asmvik/formulae", "https://github.com/asmvik/homebrew-formulae.git"
 tap "felixkratz/formulae", trusted: true
 tap "jstkdng/programs"
 tap "nikitabobko/tap"
+# casks Homebrew disabled (they fail Gatekeeper), kept in pkglists/homebrew-casks and linked by the installer
+tap "local/casks", trusted: true
 # Static checker for GitHub Actions workflow files
 brew "actionlint"
 # Tool for reverse engineering 3rd party, closed, binary Android apps
@@ -210,7 +212,7 @@ brew "zig"
 # A window border system for macOS
 brew "felixkratz/formulae/borders"
 # GPU-accelerated terminal emulator
-cask "alacritty"
+cask "local/casks/alacritty"
 # Command-line tools for building and debugging Android apps
 cask "android-commandlinetools"
 # Android SDK component
@@ -224,7 +226,7 @@ cask "bluesnooze"
 # Open source IDE for exploring and testing APIs
 cask "bruno"
 # Free and open-source web browser
-cask "chromium"
+cask "local/casks/chromium"
 # Anthropic's official Claude AI desktop app
 cask "claude"
 # Terminal-based AI coding assistant
